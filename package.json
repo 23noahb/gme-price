@@ -1,0 +1,9 @@
+{
+  "name": "gme-price-api",
+  "version": "1.0.0",
+  "description": "GME Price Fetcher API for Vercel",
+  "main": "api/prices.js",
+  "engines": {
+    "node": ">=18.x"
+  }
+}
